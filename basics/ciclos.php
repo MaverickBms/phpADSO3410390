@@ -30,11 +30,11 @@
     $inicio = rand (10,20);
     # Mostrar los números de un número random (entre 10 y 20) a la fecha actual.
     do {
-        echo "[DO.WHILE] Número: $inicio";
+        echo "Número: $inicio";
+        echo "<br>";
         $inicio++;
     } while ($inicio <= $dia);
 
-    echo "<hr>";
     # Mostrar la Tabla de multiplicar del 2
     # Utilizando un ciclo for, while y do while
     echo "<hr>";
