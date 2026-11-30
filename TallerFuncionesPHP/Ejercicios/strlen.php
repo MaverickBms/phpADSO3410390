@@ -7,18 +7,26 @@
 </head>
 <body>
 
-<h1>Ejercicio 14</h1>
+<h1>Ejercicio 9</h1>
 <h2>Enunciado:</h2>
-<p>Mostrar cuantas letras tiene el nombre.</p>
+<p>Mostrar la cantidad de caracteres que tiene la frase.</p>
+<p>El formulario de inscripción podrá imprimirse descargándose de la página institucional del SENA.</p>
 
-<h2>Solución:</h2>
+<p>Solución:</p>
 
 <?php
 
-$frase = "JuanJose";
-echo $frase;
-echo "<br>";
-echo "Mi nombre tiene " . strlen($frase) . " letras.";
+$frase = "El formulario de inscripción podrá imprimirse descargándose de la página institucional del SENA.";
+
+// Reemplazar las letras acentuadas por letras sin tilde
+// para que strlen() cuente cada carácter como un byte.
+$fraseSinAcentos = str_replace(
+    ["á", "é", "í", "ó", "ú", "Á", "É", "Í", "Ó", "Ú", "ñ", "Ñ"],
+    ["a", "e", "i", "o", "u", "A", "E", "I", "O", "U", "n", "N"],
+    $frase
+);
+
+echo "Cantidad de caracteres: " . strlen($fraseSinAcentos);
 
 ?>
 

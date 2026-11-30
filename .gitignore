@@ -21,3 +21,8 @@ Thumbs.db
 # Dependencies
 vendor/
 node_modules/
+
+# Archives
+*.zip
+*.rar
+*.7z

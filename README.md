@@ -12,9 +12,13 @@ Repositorio de ejercicios y talleres PHP del programa ADSO 3410390.
 │   ├── form2/              # Formulario
 │   ├── form3/              # Formulario
 │   └── Guia4/              # Guía 4 - Problemas 2 al 6
-└── TallerFuncionesPHP/     # Taller de funciones PHP
-    ├── CSS/                # Estilos del taller
-    └── Ejercicios/         # Ejercicios de funciones
+├── TallerFuncionesPHP/     # Taller de funciones PHP
+│   ├── Ejercicios/         # Ejercicios de funciones
+│   └── Evidencia/          # Evidencia del taller
+└── Taller_PHP_POO/         # Taller de PHP orientado a objetos
+    ├── Ejercicio_1_Empleado/
+    ├── Ejercicio_2_Cuentas/
+    └── Ejercicio_3_Cuentas_Sesion/
 ```
 
 ## Requisitos
