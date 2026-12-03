@@ -1,6 +1,6 @@
 <?php
-session_start();
 require_once 'Cuenta.php';
+session_start();
 
 // El arreglo de cuentas se guarda en la sesión del usuario.
 if (!isset($_SESSION['cuentas'])) {

@@ -1,6 +1,6 @@
 <?php
-session_start();
 require_once 'Cuenta.php';
+session_start();
 
 if (!isset($_SESSION['cuentas'])) {
     $_SESSION['cuentas'] = array();
